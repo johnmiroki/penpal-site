@@ -40,18 +40,15 @@
             width: 120px;
             height: 120px;
             border-radius: 26px;
-            background: linear-gradient(135deg, #3b82f6 0%, #1d4ed8 100%);
-            display: flex;
-            align-items: center;
-            justify-content: center;
+            overflow: hidden;
             margin: 0 auto 28px;
             box-shadow: 0 8px 32px rgba(59, 130, 246, 0.4);
         }
 
-        .app-icon svg {
-            width: 64px;
-            height: 64px;
-            fill: white;
+        .app-icon img {
+            width: 100%;
+            height: 100%;
+            display: block;
         }
 
         .hero h1 {
@@ -305,11 +302,7 @@
 
     <section class="hero">
         <div class="app-icon">
-            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
-                <path d="M11.15 15.18c.39-.4.39-1.03 0-1.42-.39-.39-1.03-.39-1.42 0l-3.54 3.54c-.39.39-.39 1.02 0 1.41.39.4 1.02.4 1.41 0l3.55-3.53zM9.71 6.29c-.39-.39-1.02-.39-1.41 0-.39.39-.39 1.02 0 1.41L11.59 11H3c-.55 0-1 .45-1 1s.45 1 1 1h8.59l-3.29 3.29c-.39.39-.39 1.02 0 1.41.39.39 1.02.39 1.41 0l4-4c.39-.39.39-1.02 0-1.41l-4-4.01z" fill="none"/>
-                <path d="M19.5 2h-7C11.12 2 10 3.12 10 4.5v1C10 6.33 10.67 7 11.5 7S13 6.33 13 5.5V5h6v14h-6v-.5c0-.83-.67-1.5-1.5-1.5S10 17.67 10 18.5v1C10 20.88 11.12 22 12.5 22h7c1.38 0 2.5-1.12 2.5-2.5v-15C22 3.12 20.88 2 19.5 2z"/>
-                <circle cx="6" cy="12" r="1.5"/>
-            </svg>
+            <img src="AppIcon.png" alt="PenPal app icon">
         </div>
         <h1>PenPal</h1>
         <p class="tagline">Your personal GLP-1 medication companion. Track injections, monitor weight, see if it's working.</p>
