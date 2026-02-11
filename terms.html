@@ -75,7 +75,21 @@
 
         <h2>Not Medical Advice</h2>
         <p class="emphasis">PenPal is a tracking tool only. It does not provide medical advice, diagnosis, or treatment recommendations. Always consult your healthcare provider before starting, stopping, or changing any medication or treatment plan.</p>
-        <p>Pharmacokinetic calculations (residual levels, half-life estimates) are based on published clinical data and are approximations only. Individual responses to medication may vary. Do not use these calculations to make medical decisions.</p>
+        <p>Pharmacokinetic calculations (residual levels, half-life estimates) are based on published clinical data and are approximations only. Residual levels are estimated using first-order elimination kinetics: amount &times; 0.5^(elapsed hours &divide; half-life hours). Individual responses to medication may vary. Do not use these calculations to make medical decisions.</p>
+
+        <h2>Not a Dosage Calculator</h2>
+        <p>PenPal does not calculate, recommend, or prescribe medication dosages. The dose options shown in the app are the FDA-approved dose progression for each medication, provided for user reference only. All dosing decisions must be made by your prescribing healthcare provider.</p>
+
+        <h2>Data Sources and Methodology</h2>
+        <p>The health data and calculations in PenPal are based on peer-reviewed and regulatory sources. The methodology for each calculation is as follows:</p>
+        <ul>
+            <li><span class="emphasis">BMI:</span> Calculated as weight (kg) &divide; height (m)&sup2;. Categories follow WHO standards: underweight (&lt;18.5), normal (18.5&ndash;24.9), overweight (25&ndash;29.9), obese (&ge;30).</li>
+            <li><span class="emphasis">Residual Medication Levels:</span> Estimated using first-order elimination kinetics based on FDA-approved half-life values. This is an approximation; individual metabolism may vary.</li>
+            <li><span class="emphasis">Weight Loss Rate:</span> Calculated as (current weight &minus; target weight) &divide; (timeframe in weeks). This is a simple linear estimate. Healthy rate (0.5&ndash;1 kg/week) per CDC guidelines.</li>
+            <li><span class="emphasis">Next Injection Date:</span> Estimated by adding 7 days to the most recent injection timestamp, per FDA-approved prescribing information.</li>
+            <li><span class="emphasis">Injection Site Rotation:</span> Suggested sites rotate through user-selected areas, prioritizing the least-recently-used site, per FDA prescribing information guidance.</li>
+            <li><span class="emphasis">Resting Heart Rate:</span> Values are read directly from Apple Health. The app does not measure heart rate. Normal range (60&ndash;100 BPM) per AHA guidelines.</li>
+        </ul>
 
         <h2>Subscriptions</h2>
         <p>PenPal offers a free tier and optional premium subscriptions:</p>
@@ -113,7 +127,7 @@
         <h2>Contact</h2>
         <p>For questions about these terms, contact us at fall4her+penpal@gmail.com</p>
 
-        <p class="updated">Last updated: January 2026</p>
+        <p class="updated">Last updated: February 2026</p>
     </div>
 </body>
 </html>
