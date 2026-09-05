@@ -3,8 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>PenPal — GLP-1 Injection & Weight Tracker</title>
-    <meta name="description" content="Track your GLP-1 medication journey. Log injections, monitor weight, visualize medication levels, and get personalized insights.">
+    <title>PenPal: GLP-1 Shot Tracker for Ozempic, Mounjaro &amp; Wegovy</title>
+    <meta name="description" content="Log GLP-1 injections and weight, build a PDF report for your next appointment, and keep tracking after your last shot. For Ozempic, Wegovy, Mounjaro and Zepbound.">
+    <link rel="canonical" href="https://johnmiroki.github.io/penpal-site/">
+    <meta name="apple-itunes-app" content="app-id=6758325416">
+    <meta name="theme-color" content="#0a1628">
+    <link rel="icon" type="image/png" href="icon-240.png">
+    <link rel="apple-touch-icon" href="icon-240.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PenPal">
+    <meta property="og:title" content="PenPal: GLP-1 Shot Tracker">
+    <meta property="og:description" content="Log GLP-1 injections and weight, build a PDF report for your next appointment, and keep tracking after your last shot. For Ozempic, Wegovy, Mounjaro and Zepbound.">
+    <meta property="og:url" content="https://johnmiroki.github.io/penpal-site/">
+    <meta property="og:image" content="https://johnmiroki.github.io/penpal-site/og-image.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta property="og:image:alt" content="PenPal app icon next to the words GLP-1 Shot Tracker">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="PenPal: GLP-1 Shot Tracker">
+    <meta name="twitter:description" content="Log GLP-1 injections and weight, build a PDF report for your next appointment, and keep tracking after your last shot. For Ozempic, Wegovy, Mounjaro and Zepbound.">
+    <meta name="twitter:image" content="https://johnmiroki.github.io/penpal-site/og-image.png">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "PenPal: GLP-1 Shot Tracker",
+      "applicationCategory": "HealthApplication",
+      "operatingSystem": "iOS 26.2 or later, iPadOS, macOS, visionOS",
+      "url": "https://johnmiroki.github.io/penpal-site/",
+      "installUrl": "https://apps.apple.com/app/id6758325416",
+      "image": "https://johnmiroki.github.io/penpal-site/og-image.png",
+      "description": "Log GLP-1 injections and weight, build a PDF report for your next appointment, and keep tracking after your last shot. For Ozempic, Wegovy, Mounjaro and Zepbound.",
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" }
+    }
+    </script>
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
 
@@ -211,6 +243,30 @@
         .icon-orange { background: rgba(249, 115, 22, 0.12); }
         .icon-pink { background: rgba(236, 72, 153, 0.12); }
         .icon-teal { background: rgba(20, 184, 166, 0.12); }
+        .icon-indigo { background: rgba(99, 102, 241, 0.12); }
+        .icon-yellow { background: rgba(234, 179, 8, 0.14); }
+        .icon-slate { background: rgba(100, 116, 139, 0.14); }
+
+        /* Bottom call to action */
+        .cta-banner {
+            background: linear-gradient(180deg, #0a1628 0%, #1a3a5c 100%);
+            padding: 72px 24px;
+            text-align: center;
+        }
+
+        .cta-banner h2 {
+            font-size: 36px;
+            font-weight: 700;
+            color: #fff;
+            margin-bottom: 12px;
+        }
+
+        .cta-banner p {
+            font-size: 17px;
+            color: rgba(255, 255, 255, 0.7);
+            max-width: 520px;
+            margin: 0 auto 28px;
+        }
 
         /* Privacy banner */
         .privacy-banner {
@@ -290,6 +346,7 @@
             .screenshots h2, .features h2 { font-size: 28px; }
             .screenshot-row img { width: 220px; }
             .privacy-banner h2 { font-size: 24px; }
+            .cta-banner h2 { font-size: 26px; }
         }
 
         @media (max-width: 480px) {
@@ -302,12 +359,12 @@
 
     <section class="hero">
         <div class="app-icon">
-            <img src="AppIcon.png" alt="PenPal app icon">
+            <img src="icon-240.png" alt="PenPal app icon" width="120" height="120">
         </div>
         <h1>PenPal</h1>
-        <p class="tagline">Your personal GLP-1 medication companion. Track injections, monitor weight, see if it's working.</p>
+        <p class="tagline">Log your shots and weight, bring a clear report to your next appointment, and keep tracking after your last injection.</p>
         <div class="cta-row">
-            <a href="#" class="btn-appstore">
+            <a href="https://apps.apple.com/app/id6758325416" class="btn-appstore">
                 <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
                 Download on the App Store
             </a>
@@ -317,7 +374,7 @@
 
     <section class="screenshots">
         <h2>See it in action</h2>
-        <p class="subtitle">Dashboard, injection tracking, and smart insights — at a glance.</p>
+        <p class="subtitle">Dashboard, injection history, and insights at a glance.</p>
         <div class="screenshot-row">
             <img src="screenshots/dashboard.png" alt="PenPal dashboard showing next injection, weight progress, and BMI" loading="lazy">
             <img src="screenshots/injections.png" alt="Injection history with doses, sites, and medication details" loading="lazy">
@@ -332,32 +389,47 @@
             <div class="feature-card">
                 <div class="feature-icon icon-blue">💉</div>
                 <h3>Injection Tracking</h3>
-                <p>Log every dose with date, time, site, and medication. Smart reminders so you never miss one.</p>
+                <p>Log every dose with date, time, site, and medication. Reminders and Home Screen widgets tell you when the next shot is due, and site rotation keeps you from reusing the same spot.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon icon-green">⚖️</div>
-                <h3>Weight Management</h3>
-                <p>Quick-entry logging, goal tracking, trend analysis, and healthy rate guidance. Metric or imperial.</p>
+                <h3>Weight Tracking</h3>
+                <p>Quick-entry weigh-ins, goal tracking, weekly loss rate, and healthy-rate guidance. Metric or imperial.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon icon-slate">📄</div>
+                <h3>Appointment Report</h3>
+                <p>Create a PDF of your recorded doses and weight changes for the last 30 or 90 days, all history, or your own dates. Preview it before you share.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon icon-yellow">📝</div>
+                <h3>Wellbeing Check-ins</h3>
+                <p>Record appetite, energy, symptoms, and small wins each day. A free seven-day recap shows what changed, with no streak to lose.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon icon-purple">📊</div>
-                <h3>Smart Insights</h3>
-                <p>Goal projections, plateau detection, dose suggestions, and personalized progress updates.</p>
+                <h3>Insights</h3>
+                <p>Compare this week's weight, appetite, and energy with last week's, and see how many days support each comparison. Sparse data stays unscored, and nothing here recommends dose changes.</p>
             </div>
             <div class="feature-card">
-                <div class="feature-icon icon-orange">🧬</div>
+                <div class="feature-icon icon-indigo">🏔️</div>
+                <h3>Summit: After Your Last Injection</h3>
+                <p>Treatment ended? Summit follows your weight against your Summit weight, with an adjustable Hold-band and weigh-in reminders.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon icon-orange">🏆</div>
+                <h3>Trophy Case</h3>
+                <p>28 badges earned from the records you already keep: doses, recorded days, check-ins, wins, reports, and goal milestones. Share any badge as a card.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon icon-pink">🧬</div>
                 <h3>Medication Science</h3>
-                <p>Visualize residual medication levels with pharmacokinetics charts. Track half-life decay and steady state.</p>
-            </div>
-            <div class="feature-card">
-                <div class="feature-icon icon-pink">❤️</div>
-                <h3>Apple Health</h3>
-                <p>Import weight automatically. Export entries back to Health. Background sync keeps everything current.</p>
+                <p>See estimated residual medication levels over time, based on published half-lives for semaglutide and tirzepatide.</p>
             </div>
             <div class="feature-card">
                 <div class="feature-icon icon-teal">☁️</div>
-                <h3>iCloud Sync</h3>
-                <p>Your data follows you across iPhone, iPad, Mac, and Vision Pro. Encrypted by Apple. Or stay local-only.</p>
+                <h3>Apple Health &amp; iCloud</h3>
+                <p>Import weight from Apple Health and export it back. Sync across iPhone, iPad, Mac, and Apple Vision Pro through your own iCloud, or stay local-only.</p>
             </div>
         </div>
     </section>
@@ -372,6 +444,15 @@
             <span class="pill">No tracking</span>
             <span class="pill">iCloud encrypted</span>
         </div>
+    </section>
+
+    <section class="cta-banner">
+        <h2>Free to start</h2>
+        <p>Track up to 12 injections free. Premium unlocks unlimited tracking. Take a guided tour with sample data before entering your own.</p>
+        <a href="https://apps.apple.com/app/id6758325416" class="btn-appstore">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            Download on the App Store
+        </a>
     </section>
 
     <footer>
