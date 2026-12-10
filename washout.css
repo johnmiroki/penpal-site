@@ -1,0 +1,166 @@
+* { margin: 0; padding: 0; box-sizing: border-box; }
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "Helvetica Neue", sans-serif;
+    line-height: 1.6;
+    color: #1d1d1f;
+    background: #f5f5f7;
+    -webkit-font-smoothing: antialiased;
+}
+
+a { color: #2d6da8; }
+
+.topbar {
+    background: #0a1628;
+    padding: 14px 24px;
+}
+.topbar a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: 600;
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+}
+.topbar img { width: 32px; height: 32px; border-radius: 8px; }
+
+.page-head {
+    background: linear-gradient(180deg, #0a1628 0%, #1a3a5c 60%, #2d6da8 100%);
+    color: #fff;
+    padding: 56px 24px 64px;
+    text-align: center;
+}
+.page-head h1 {
+    font-size: 40px;
+    line-height: 1.15;
+    letter-spacing: -0.02em;
+    max-width: 760px;
+    margin: 0 auto 16px;
+}
+.page-head p {
+    font-size: 18px;
+    color: rgba(255, 255, 255, 0.8);
+    max-width: 640px;
+    margin: 0 auto;
+}
+
+main {
+    max-width: 760px;
+    margin: -32px auto 0;
+    padding: 0 20px 64px;
+}
+
+.card {
+    background: #fff;
+    border-radius: 16px;
+    padding: 28px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.06);
+    margin-bottom: 24px;
+}
+.card h2 { font-size: 24px; margin-bottom: 12px; letter-spacing: -0.01em; }
+.card h3 { font-size: 17px; margin: 18px 0 6px; }
+.card p, .card li { font-size: 16px; color: #3a3a3c; }
+.card p + p { margin-top: 10px; }
+.card ul { padding-left: 20px; }
+.card li + li { margin-top: 6px; }
+
+.answer {
+    border-left: 4px solid #2d6da8;
+}
+.answer p { font-size: 17px; color: #1d1d1f; }
+
+form.washout label {
+    display: block;
+    font-weight: 600;
+    font-size: 15px;
+    margin: 4px 0 6px;
+}
+form.washout input[type="datetime-local"],
+form.washout select {
+    font: inherit;
+    font-size: 16px;
+    padding: 10px 12px;
+    border: 1px solid #d2d2d7;
+    border-radius: 10px;
+    width: 100%;
+    max-width: 320px;
+    background: #fff;
+    color: #1d1d1f;
+}
+.field { margin-bottom: 16px; }
+
+.results {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 12px;
+    margin: 20px 0 12px;
+}
+.result {
+    background: #f5f5f7;
+    border-radius: 12px;
+    padding: 14px 16px;
+}
+.result .label { font-size: 13px; color: #6e6e73; }
+.result .value { font-size: 26px; font-weight: 700; color: #0a1628; }
+.result .value.small { font-size: 18px; padding-top: 6px; }
+.note { font-size: 14px; color: #6e6e73; min-height: 1.6em; }
+
+svg.decay {
+    width: 100%;
+    height: auto;
+    margin-top: 12px;
+}
+svg.decay .grid { stroke: #e5e5ea; stroke-width: 1; }
+svg.decay .axis { fill: #8e8e93; font-size: 12px; font-family: inherit; }
+svg.decay .curve { fill: none; stroke: #2d6da8; stroke-width: 3; }
+svg.decay .clear { stroke: #8e8e93; stroke-width: 1.5; stroke-dasharray: 5 4; }
+svg.decay .marker { fill: #fff; stroke: #0a1628; stroke-width: 3; }
+.legend { font-size: 13px; color: #6e6e73; margin-top: 4px; }
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+    margin-top: 8px;
+}
+th, td {
+    text-align: left;
+    padding: 9px 10px;
+    border-bottom: 1px solid #e5e5ea;
+}
+th { font-size: 13px; color: #6e6e73; font-weight: 600; }
+
+.cta {
+    background: linear-gradient(180deg, #0a1628 0%, #1a3a5c 100%);
+    color: #fff;
+    text-align: center;
+}
+.cta h2 { color: #fff; }
+.cta p { color: rgba(255, 255, 255, 0.8); max-width: 520px; margin: 0 auto 20px; }
+.btn-appstore {
+    display: inline-block;
+    background: #fff;
+    color: #1d1d1f;
+    text-decoration: none;
+    padding: 12px 26px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: 600;
+}
+
+.sources li { font-size: 14px; }
+
+footer {
+    background: #000;
+    padding: 32px 24px;
+    text-align: center;
+}
+footer p { font-size: 13px; color: rgba(255, 255, 255, 0.45); margin-bottom: 8px; max-width: 760px; margin-left: auto; margin-right: auto; }
+footer a { color: rgba(255, 255, 255, 0.6); text-decoration: none; margin: 0 10px; font-size: 14px; }
+.footer-links { margin-bottom: 14px; }
+
+@media (max-width: 600px) {
+    .page-head h1 { font-size: 30px; }
+    svg.decay .axis { font-size: 20px; }
+    .card { padding: 22px; }
+}

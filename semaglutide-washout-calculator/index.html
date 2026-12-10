@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Long Does Ozempic Stay in Your System? Semaglutide Washout Calculator</title>
+    <meta name="description" content="Semaglutide (Ozempic, Wegovy) has a half-life of about one week. Enter your last injection date to estimate how much is left, with the FDA label wording and the math shown.">
+    <link rel="canonical" href="https://johnmiroki.github.io/penpal-site/semaglutide-washout-calculator/">
+    <meta name="apple-itunes-app" content="app-id=6758325416">
+    <meta name="theme-color" content="#0a1628">
+    <link rel="icon" type="image/png" href="../icon-240.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PenPal">
+    <meta property="og:title" content="How long does Ozempic stay in your system?">
+    <meta property="og:description" content="A free semaglutide washout calculator based on the half-life in the FDA labels.">
+    <meta property="og:url" content="https://johnmiroki.github.io/penpal-site/semaglutide-washout-calculator/">
+    <meta property="og:image" content="https://johnmiroki.github.io/penpal-site/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "How long does Ozempic or Wegovy stay in your system?",
+      "url": "https://johnmiroki.github.io/penpal-site/semaglutide-washout-calculator/",
+      "dateModified": "2026-12-10",
+      "about": { "@type": "Drug", "name": "Semaglutide", "alternateName": ["Ozempic", "Wegovy"] },
+      "isPartOf": { "@type": "WebSite", "name": "PenPal", "url": "https://johnmiroki.github.io/penpal-site/" }
+    }
+    </script>
+    <link rel="stylesheet" href="../washout.css">
+    <script src="../washout.js" defer></script>
+</head>
+<body>
+    <div class="topbar"><a href="../"><img src="../icon-240.png" alt="">PenPal</a></div>
+
+    <header class="page-head">
+        <h1>How long does Ozempic or Wegovy stay in your system?</h1>
+        <p>Enter the date of your last semaglutide injection. The calculator estimates how much of it is left, using the half-life in the FDA labels.</p>
+    </header>
+
+    <main>
+        <section class="card answer">
+            <h2>The short answer</h2>
+            <p>Semaglutide, the medicine in Ozempic and Wegovy, has an elimination half-life of about one week. Every week after your last dose, about half of what remained is gone.</p>
+            <p>The Ozempic label says semaglutide &ldquo;will be present in the circulation for about 5 weeks after the last dose.&rdquo; The Wegovy label says &ldquo;about 5 to 7 weeks after the last injectable dose of 2.4 mg or 7.2 mg.&rdquo;</p>
+        </section>
+
+        <section class="card">
+            <h2>Washout calculator</h2>
+            <form class="washout" data-span-weeks="7" onsubmit="return false">
+                <input type="hidden" name="half-life" value="168">
+                <div class="field">
+                    <label for="last-dose">Date and time of your last injection</label>
+                    <input type="datetime-local" id="last-dose" name="last-dose" required>
+                </div>
+                <div class="results" aria-live="polite">
+                    <div class="result"><div class="label">Left of the level after your last dose</div><div class="value" data-out="percent">&ndash;</div></div>
+                    <div class="result"><div class="label">Half-lives since your last dose</div><div class="value" data-out="half-lives">&ndash;</div></div>
+                    <div class="result"><div class="label">About 3% left on</div><div class="value small" data-out="clear-by">&ndash;</div></div>
+                </div>
+                <p class="note" data-out="note"></p>
+                <svg class="decay" role="img" aria-label="Curve of the semaglutide level falling by half each week after the last dose"></svg>
+                <p class="legend">The bottom axis is weeks after your last dose. The dot is today. The dashed line is five half-lives, where about 3% is left.</p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Week by week after the last dose</h2>
+            <p>Share of the level right after your last dose, at a half-life of one week. The share is the same for every dose strength and for every length of treatment.</p>
+            <table>
+                <thead><tr><th>Time after last dose</th><th>Left</th></tr></thead>
+                <tbody>
+                    <tr><td>1 week</td><td>50%</td></tr>
+                    <tr><td>2 weeks</td><td>25%</td></tr>
+                    <tr><td>3 weeks</td><td>13%</td></tr>
+                    <tr><td>4 weeks</td><td>6.3%</td></tr>
+                    <tr><td>5 weeks</td><td>3.1%</td></tr>
+                    <tr><td>6 weeks</td><td>1.6%</td></tr>
+                    <tr><td>7 weeks</td><td>less than 1%</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>How this estimate works</h2>
+            <p>The calculator uses first-order elimination: after each half-life, half of the remaining medicine is gone. The share left after <em>t</em> hours is 0.5 to the power of <em>t</em> &divide; 168.</p>
+            <p>Every earlier dose falls at the same rate. So the share left, compared with the level right after your last dose, does not depend on your dose or on how many weeks you injected.</p>
+            <p>Pharmacology often counts a medicine as cleared after five half-lives, when about 3% is left. For semaglutide that is about five weeks, which matches the Ozempic label.</p>
+            <h3>Limits of the model</h3>
+            <ul>
+                <li>The model starts the decline at the moment of the injection. The labels say semaglutide reaches its highest level 1 to 3 days after the dose, so the real decline starts later.</li>
+                <li>Half-life differs from person to person. The labels give an approximate value.</li>
+                <li>This is an estimate from a formula, not a blood test.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>What this estimate does not tell you</h2>
+            <p>The level in your blood is not the same as the effects you feel. Appetite, side effects and weight can change on a different schedule.</p>
+            <p>This page does not tell you when to stop, restart or switch a medicine, or when to plan surgery or a pregnancy. Ask your prescriber about those decisions.</p>
+        </section>
+
+        <section class="card cta">
+            <h2>See this curve from your own records</h2>
+            <p>PenPal logs your GLP-1 injections and shows the estimated medication level from the doses you record. After your last injection, Summit follows your weight while the medicine washes out.</p>
+            <a class="btn-appstore" href="https://apps.apple.com/app/id6758325416">Download PenPal on the App Store</a>
+        </section>
+
+        <section class="card sources">
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=adec4fd2-6858-4c99-91d4-531f5f2a2d79">Ozempic (semaglutide) injection, US prescribing information</a>, DailyMed, label version of June 1, 2026. Section 12.3: &ldquo;Maximum concentration of semaglutide is reached 1 to 3 days post dose.&rdquo; &ldquo;With an elimination half-life of approximately 1 week, semaglutide will be present in the circulation for about 5 weeks after the last dose.&rdquo;</li>
+                <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=ee06186f-2aa3-4990-a760-757579d8f77b">Wegovy (semaglutide), US prescribing information</a>, DailyMed, label version of June 18, 2026. Section 12.3: &ldquo;With an elimination half-life of approximately 1 week, semaglutide will be present in the circulation for about 5 to 7 weeks after the last injectable dose of 2.4 mg or 7.2 mg or oral dose of 25 mg.&rdquo;</li>
+            </ul>
+            <p>Also see the <a href="../tirzepatide-washout-calculator/">tirzepatide (Mounjaro, Zepbound) washout calculator</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../">PenPal</a>
+            <a href="../privacy_policy.html">Privacy Policy</a>
+            <a href="../terms.html">Terms of Use</a>
+            <a href="../support.html">Support</a>
+        </div>
+        <p>&copy; 2026 PenPal. This page is for information only &mdash; not medical advice and not a dosage calculator. Always consult your healthcare provider.</p>
+        <p>Ozempic and Wegovy are trademarks of Novo Nordisk. Mounjaro and Zepbound are trademarks of Eli Lilly. PenPal is not affiliated with either company.</p>
+    </footer>
+</body>
+</html>

@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>How Long Does Mounjaro Stay in Your System? Tirzepatide Washout Calculator</title>
+    <meta name="description" content="Tirzepatide (Mounjaro, Zepbound) has a half-life of about 5 days. Enter your last injection date to estimate how much is left, with the FDA label wording and the math shown.">
+    <link rel="canonical" href="https://johnmiroki.github.io/penpal-site/tirzepatide-washout-calculator/">
+    <meta name="apple-itunes-app" content="app-id=6758325416">
+    <meta name="theme-color" content="#0a1628">
+    <link rel="icon" type="image/png" href="../icon-240.png">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="PenPal">
+    <meta property="og:title" content="How long does Mounjaro stay in your system?">
+    <meta property="og:description" content="A free tirzepatide washout calculator based on the half-life in the FDA labels.">
+    <meta property="og:url" content="https://johnmiroki.github.io/penpal-site/tirzepatide-washout-calculator/">
+    <meta property="og:image" content="https://johnmiroki.github.io/penpal-site/og-image.png">
+    <meta name="twitter:card" content="summary_large_image">
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "WebPage",
+      "name": "How long does Mounjaro or Zepbound stay in your system?",
+      "url": "https://johnmiroki.github.io/penpal-site/tirzepatide-washout-calculator/",
+      "dateModified": "2026-12-10",
+      "about": { "@type": "Drug", "name": "Tirzepatide", "alternateName": ["Mounjaro", "Zepbound"] },
+      "isPartOf": { "@type": "WebSite", "name": "PenPal", "url": "https://johnmiroki.github.io/penpal-site/" }
+    }
+    </script>
+    <link rel="stylesheet" href="../washout.css">
+    <script src="../washout.js" defer></script>
+</head>
+<body>
+    <div class="topbar"><a href="../"><img src="../icon-240.png" alt="">PenPal</a></div>
+
+    <header class="page-head">
+        <h1>How long does Mounjaro or Zepbound stay in your system?</h1>
+        <p>Enter the date of your last tirzepatide injection. The calculator estimates how much of it is left, using the half-life in the FDA labels.</p>
+    </header>
+
+    <main>
+        <section class="card answer">
+            <h2>The short answer</h2>
+            <p>Tirzepatide, the medicine in Mounjaro and Zepbound, has an elimination half-life of about 5 days. The Mounjaro label gives &ldquo;approximately 5 days&rdquo;. The Zepbound label gives &ldquo;approximately 5-6 days in patients with overweight or obesity&rdquo;.</p>
+            <p>After five half-lives, about 3% is left. That is about 25 days at a half-life of 5 days, and about 30 days at 6 days. Neither label gives a number of weeks after the last dose.</p>
+        </section>
+
+        <section class="card">
+            <h2>Washout calculator</h2>
+            <form class="washout" data-span-weeks="5" onsubmit="return false">
+                <div class="field">
+                    <label for="last-dose">Date and time of your last injection</label>
+                    <input type="datetime-local" id="last-dose" name="last-dose" required>
+                </div>
+                <div class="field">
+                    <label for="half-life">Half-life</label>
+                    <select id="half-life" name="half-life">
+                        <option value="120" selected>5 days (Mounjaro label)</option>
+                        <option value="144">6 days (Zepbound, upper end)</option>
+                    </select>
+                </div>
+                <div class="results" aria-live="polite">
+                    <div class="result"><div class="label">Left of the level after your last dose</div><div class="value" data-out="percent">&ndash;</div></div>
+                    <div class="result"><div class="label">Half-lives since your last dose</div><div class="value" data-out="half-lives">&ndash;</div></div>
+                    <div class="result"><div class="label">About 3% left on</div><div class="value small" data-out="clear-by">&ndash;</div></div>
+                </div>
+                <p class="note" data-out="note"></p>
+                <svg class="decay" role="img" aria-label="Curve of the tirzepatide level falling by half every 5 to 6 days after the last dose"></svg>
+                <p class="legend">The bottom axis is weeks after your last dose. The dot is today. The dashed line is five half-lives, where about 3% is left.</p>
+            </form>
+        </section>
+
+        <section class="card">
+            <h2>Week by week after the last dose</h2>
+            <p>Share of the level right after your last dose. The share is the same for every dose strength and for every length of treatment.</p>
+            <table>
+                <thead><tr><th>Time after last dose</th><th>Left at 5 days</th><th>Left at 6 days</th></tr></thead>
+                <tbody>
+                    <tr><td>1 week</td><td>38%</td><td>45%</td></tr>
+                    <tr><td>2 weeks</td><td>14%</td><td>20%</td></tr>
+                    <tr><td>3 weeks</td><td>5.4%</td><td>8.8%</td></tr>
+                    <tr><td>4 weeks</td><td>2.1%</td><td>3.9%</td></tr>
+                    <tr><td>5 weeks</td><td>less than 1%</td><td>1.8%</td></tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="card">
+            <h2>How this estimate works</h2>
+            <p>The calculator uses first-order elimination: after each half-life, half of the remaining medicine is gone. The share left after <em>t</em> hours is 0.5 to the power of <em>t</em> &divide; the half-life in hours (120 for 5 days, 144 for 6 days).</p>
+            <p>Every earlier dose falls at the same rate. So the share left, compared with the level right after your last dose, does not depend on your dose or on how many weeks you injected.</p>
+            <p>Pharmacology often counts a medicine as cleared after five half-lives, when about 3% is left.</p>
+            <h3>Limits of the model</h3>
+            <ul>
+                <li>The model starts the decline at the moment of the injection. The labels say tirzepatide reaches its highest level 8 to 72 hours after the dose, so the real decline starts later.</li>
+                <li>Half-life differs from person to person. The labels give an approximate value.</li>
+                <li>This is an estimate from a formula, not a blood test.</li>
+            </ul>
+        </section>
+
+        <section class="card">
+            <h2>What this estimate does not tell you</h2>
+            <p>The level in your blood is not the same as the effects you feel. Appetite, side effects and weight can change on a different schedule.</p>
+            <p>This page does not tell you when to stop, restart or switch a medicine, or when to plan surgery or a pregnancy. Ask your prescriber about those decisions.</p>
+        </section>
+
+        <section class="card cta">
+            <h2>See this curve from your own records</h2>
+            <p>PenPal logs your GLP-1 injections and shows the estimated medication level from the doses you record. After your last injection, Summit follows your weight while the medicine washes out.</p>
+            <a class="btn-appstore" href="https://apps.apple.com/app/id6758325416">Download PenPal on the App Store</a>
+        </section>
+
+        <section class="card sources">
+            <h2>Sources</h2>
+            <ul>
+                <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=d2d7da5d-ad07-4228-955f-cf7e355c8cc0">Mounjaro (tirzepatide) injection, US prescribing information</a>, DailyMed, label version of November 16, 2026. Section 12.3: &ldquo;Following subcutaneous administration, the time to maximum plasma concentration of tirzepatide ranges from 8 to 72 hours.&rdquo; &ldquo;The apparent population mean clearance of tirzepatide is 0.061 L/h with an elimination half-life of approximately 5 days, enabling once-weekly dosing.&rdquo;</li>
+                <li><a href="https://dailymed.nlm.nih.gov/dailymed/drugInfo.cfm?setid=487cd7e7-434c-4925-99fa-aa80b1cc776b">Zepbound (tirzepatide) injection, US prescribing information</a>, DailyMed, label version of November 16, 2026. Section 12.3: &ldquo;Following subcutaneous administration, the median time (range) to maximum plasma concentration of tirzepatide is 24 hours (8 to 72 hours).&rdquo; &ldquo;The elimination half-life is approximately 5-6 days in patients with overweight or obesity, and in patients with OSA and obesity.&rdquo;</li>
+            </ul>
+            <p>Also see the <a href="../semaglutide-washout-calculator/">semaglutide (Ozempic, Wegovy) washout calculator</a>.</p>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-links">
+            <a href="../">PenPal</a>
+            <a href="../privacy_policy.html">Privacy Policy</a>
+            <a href="../terms.html">Terms of Use</a>
+            <a href="../support.html">Support</a>
+        </div>
+        <p>&copy; 2026 PenPal. This page is for information only &mdash; not medical advice and not a dosage calculator. Always consult your healthcare provider.</p>
+        <p>Ozempic and Wegovy are trademarks of Novo Nordisk. Mounjaro and Zepbound are trademarks of Eli Lilly. PenPal is not affiliated with either company.</p>
+    </footer>
+</body>
+</html>
