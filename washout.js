@@ -111,20 +111,25 @@
         lastDoseInput.value = toLocalInputValue(weekAgo);
         lastDoseInput.max = toLocalInputValue(new Date());
 
+        function clearResults() {
+            out.percent.textContent = '–';
+            out.halfLives.textContent = '–';
+            out.clearBy.textContent = '–';
+        }
+
         function update() {
             var halfLifeHours = Number(halfLifeSelect.value);
             var lastDose = new Date(lastDoseInput.value);
             var now = new Date();
             if (isNaN(lastDose.getTime())) {
+                clearResults();
                 out.note.textContent = 'Enter the date and time of your last injection.';
                 drawCurve(svg, halfLifeHours, spanHours, null);
                 return;
             }
             var hours = (now.getTime() - lastDose.getTime()) / HOUR_MS;
             if (hours < 0) {
-                out.percent.textContent = '–';
-                out.halfLives.textContent = '–';
-                out.clearBy.textContent = formatDate(clearByDate(lastDose, halfLifeHours));
+                clearResults();
                 out.note.textContent = 'That date is in the future. Enter the date of an injection you already took.';
                 drawCurve(svg, halfLifeHours, spanHours, null);
                 return;
